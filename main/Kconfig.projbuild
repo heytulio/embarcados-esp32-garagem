@@ -1,0 +1,21 @@
+menu "Configs do Projeto"
+
+    config WIFI_SSID
+        string "NOME DA REDE WIFI"
+        default "DEFAULT"
+        help
+            Digite o nome (SSID) da sua rede Wi-Fi.
+
+    config WIFI_PASSWORD
+        string "SENHA DO WIFI"
+        default "DEFAULT"
+        help
+            Digite a senha da sua rede Wi-Fi.
+
+    config MQTT_BROKER_URL
+        string "URL DO BROKER"
+        default "mqtt://broker.hivemq.com"
+        help
+            URL completa do seu broker MQTT. Ex: mqtts://usuario:senha@meu-broker.com
+
+endmenu

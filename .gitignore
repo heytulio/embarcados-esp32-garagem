@@ -1,0 +1,26 @@
+# Arquivos de compilação do ESP-IDF
+/build/
+
+# Arquivos de configuração de backup
+sdkconfig.old
+sdkconfig.bak
+sdkconfig
+
+# Arquivos de dependências gerenciadas (serão baixados pelo idf.py)
+/managed_components/
+
+# Arquivos de IDEs e editores
+.vscode/
+.idea/
+*.project
+*.cproject
+*.sublime-workspace
+*.sublime-project
+.devcontainer/
+
+# Arquivos gerados pelo compilador
+*.o
+*.a
+*.elf
+*.map
+*.bin
